@@ -13,12 +13,9 @@ class HomePage extends StatelessWidget {
         appBar: AppBar(
           title: Text("Green Lytics",
           ),
-          backgroundColor: Colors.blue,
         ),
         body: Center(
-          child: Container(
             child: Text("Hello $user!, Welcone to $day Day Challenge."),
-          ),
         ),
         drawer: Drawer(),
       );

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/pages/home_page.dart';
 import 'package:flutter_application_1/pages/login_page.dart';
+import 'package:flutter_application_1/utils/routes.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 void main(){
@@ -14,13 +15,24 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
 
     return MaterialApp(
-      home: HomePage(),
+      themeMode: ThemeMode.light,
       theme: ThemeData(
-        textTheme: GoogleFonts.latoTextTheme(),
+        useMaterial3: true,
+        colorScheme: const ColorScheme.light(
+          primary: Colors.deepPurple,
+          surface: Colors.white,
+        ),
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Colors.deepPurple,
+          foregroundColor: Colors.white,
+        ),
       ),
+      debugShowCheckedModeBanner: false,
       initialRoute: "/login",
       routes: { 
-        "/login" : (context) => LoginPage()
+        "/login" : (context) => LoginPage(),
+        MyRoutes.homeRoute: (context) => HomePage(),
+        MyRoutes.loginRoute: (context) => LoginPage(),
       },
     );
   }
