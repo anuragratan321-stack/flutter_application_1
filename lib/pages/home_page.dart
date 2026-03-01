@@ -11,7 +11,9 @@ class HomePage extends StatelessWidget {
 
     return Scaffold(
         appBar: AppBar(
-          title: Text("My App"),
+          title: Text("Green Lytics",
+          ),
+          backgroundColor: Colors.blue,
         ),
         body: Center(
           child: Container(
